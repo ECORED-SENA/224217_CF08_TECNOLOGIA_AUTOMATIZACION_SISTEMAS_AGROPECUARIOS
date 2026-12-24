@@ -208,13 +208,130 @@ export default {
   },
   glosario: [
     {
-      termino: 'Término',
-      significado: 'Definición',
+      termino: 'Aspecto ambiental',
+      significado:
+        'elemento de una actividad productiva que interactúa con el ambiente, como el consumo de agua o la generación de residuos.',
+    },
+    {
+      termino: 'Causa raíz',
+      significado:
+        'origen fundamental de un problema; al eliminarla, se evita que el problema se repita.',
+    },
+    {
+      termino: 'Eficacia',
+      significado:
+        'grado en que se alcanzan las metas o los resultados programados.',
+    },
+    {
+      termino: 'Eficiencia',
+      significado:
+        'grado en que se optimizan los recursos empleados para obtener un resultado.',
+    },
+    {
+      termino: 'Elemento de protección personal',
+      significado:
+        'dispositivo que utiliza el trabajador para protegerse de un riesgo que no ha podido eliminarse por otros medios.',
+    },
+    {
+      termino: 'Indicador',
+      significado:
+        'expresión cuantitativa que mide el comportamiento de una variable y permite compararla con una meta establecida.',
+    },
+    {
+      termino: 'Inventario',
+      significado:
+        'conjunto de bienes que una organización mantiene para su uso futuro en producción, mantenimiento o venta.',
+    },
+    {
+      termino: 'Matriz de compatibilidad',
+      significado:
+        'tabla que indica qué sustancias químicas pueden almacenarse juntas y cuáles deben mantenerse separadas.',
+    },
+    {
+      termino: 'Mezcla de mercadeo',
+      significado:
+        'combinación de producto, precio, plaza y promoción utilizada para atender las necesidades de un mercado.',
+    },
+    {
+      termino: 'PEPS',
+      significado:
+        'criterio de rotación de inventarios según el cual los primeros productos en entrar son los primeros en salir.',
+    },
+    {
+      termino: 'PHVA',
+      significado:
+        'ciclo de mejora continua compuesto por cuatro etapas: planear, hacer, verificar y actuar.',
+    },
+    {
+      termino: 'Presupuesto',
+      significado:
+        'expresión monetaria de los planes de una organización para un periodo determinado.',
+    },
+    {
+      termino: 'Productividad',
+      significado:
+        'relación entre la producción obtenida y los recursos utilizados para lograrla.',
+    },
+    {
+      termino: 'Programa de producción',
+      significado:
+        'plan detallado que establece actividades, cantidades, fechas, responsables y recursos necesarios para cumplir las metas productivas.',
+    },
+    {
+      termino: 'Trazabilidad',
+      significado:
+        'capacidad de seguir y verificar el recorrido de un insumo o producto a lo largo de la cadena productiva.',
     },
   ],
   referencias: [
     {
-      referencia: '',
+      referencia:
+        'Chiavenato, I. (2011). Administración de recursos humanos. El capital humano de las organizaciones (9.ª ed.). McGraw-Hill.',
+      link: '',
+    },
+    {
+      referencia:
+        'Congreso de Colombia. (1993). Ley 99 de 1993, por la cual se crea el Ministerio del Medio Ambiente y se organiza el Sistema Nacional Ambiental.',
+      link: '',
+    },
+    {
+      referencia:
+        'Congreso de Colombia. (2025). Ley 2466 de 2025, por medio de la cual se modifica parcialmente la normatividad laboral.',
+      link: '',
+    },
+    {
+      referencia:
+        'Heizer, J. y Render, B. (2014). Principios de administración de operaciones (9.ª ed.). Pearson Educación.',
+      link: '',
+    },
+    {
+      referencia:
+        'Instituto Colombiano Agropecuario. (2020). Resolución 082394 de 2020, requisitos para la certificación en Buenas Prácticas Agrícolas.',
+      link: '',
+    },
+    {
+      referencia:
+        'Kotler, P. y Armstrong, G. (2013). Fundamentos de marketing (11.ª ed.). Pearson Educación.',
+      link: '',
+    },
+    {
+      referencia:
+        'Ministerio de Comercio, Industria y Turismo. (2019). Decreto 957 de 2019, criterios de clasificación del tamaño empresarial.',
+      link: '',
+    },
+    {
+      referencia:
+        'Ministerio del Trabajo. (2015). Decreto 1072 de 2015, Decreto Único Reglamentario del Sector Trabajo.',
+      link: '',
+    },
+    {
+      referencia:
+        'Ministerio del Trabajo. (2018). Decreto 1496 de 2018, por el cual se adopta el Sistema Globalmente Armonizado de Clasificación y Etiquetado de Productos Químicos.',
+      link: '',
+    },
+    {
+      referencia:
+        'Presidencia de la República. (1950). Código Sustantivo del Trabajo (Decreto 2663 de 1950).',
       link: '',
     },
   ],
@@ -224,13 +341,9 @@ export default {
       autores: [
         {
           nombre: 'Claudia Johanna Gómez Pérez',
-          cargo: 'Líder del Ecosistema',
+          cargo:
+            'Profesional 06 - Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
-        },
-        {
-          nombre: 'Olga Constanza Bermúdez',
-          cargo: 'Responsable de línea de producción Huila',
-          centro: 'Dirección General',
         },
       ],
     },
@@ -238,9 +351,16 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: '',
-          cargo: '',
-          centro: 'Centro XYZ - Regional XYZ',
+          nombre: 'Paola Andrea Tello Zambrano',
+          cargo: 'Experta temática',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Paula Marcela Vidal Quintero',
+          cargo: 'Evaluadora instruccional',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
       ],
     },
@@ -248,20 +368,50 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: '',
+          nombre: 'Juan José Calderón Gutiérrez',
           cargo: 'Diseñador de contenidos digitales',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: '',
+          nombre: 'Cristian Fernando Martinez Sánchez',
           cargo: 'Desarrollador <i>full stack</i>',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: '',
-          cargo: '',
+          nombre: 'Alejandro Delgado Acosta',
+          cargo: 'Intérprete lenguaje de señas',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Cristhian Giovanni Gordillo Segura',
+          cargo: 'Intérprete lenguaje de señas',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Juan Pablo Rojas Polania',
+          cargo: 'Animador y productor multimedia',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Carlos Eduardo Garavito Parada',
+          cargo: 'Animador y productor multimedia',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'María Carolina Tamayo López',
+          cargo: 'Locución',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'German Acosta Ramos',
+          cargo: 'Locución',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
@@ -271,13 +421,25 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: '',
+          nombre: 'Aixa Natalia Sendoya Fernández',
           cargo: 'Validador de recursos educativos digitales',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: '',
+          nombre: 'Ricardo Oliveros Zambrano ',
+          cargo: 'Validador de recursos educativos digitales',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Anyerson Wilfredo Pizo Ossa',
+          cargo: 'Evaluador para contenidos inclusivos y accesibles',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+        },
+        {
+          nombre: 'Daniel Ricardo Mutis Gómez',
           cargo: 'Evaluador para contenidos inclusivos y accesibles',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
